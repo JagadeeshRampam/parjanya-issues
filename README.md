@@ -101,13 +101,18 @@ anything goes out. It has its own version numbers, separate from Parjanya's,
 and its releases change nothing in the app.
 
 - **[Grove roadmap](../../issues/151)**: the state of each part
-  (the harness, the research agent, hosted models, evaluations, the coding
-  agent) and what comes next
-- **Current release:** [Grove 0.1.0](../../releases/tag/grove-v0.1.0)
-  (2 November 2026), the agent harness, first notes. The engineering notes:
+  (the harness, the research agent, the chat page, hosted models,
+  evaluations, the coding agent, the documentation agent) and what comes next
+- **Current release:** [Grove 0.8.1](../../releases/tag/grove-v0.8.1)
+  (13 December 2026): a research answer says at the top when no model wrote
+  it. Since [0.1.0](../../releases/tag/grove-v0.1.0) (2 November 2026), Grove
+  has gained hosted models, a chat page on a private test server, research
+  that reads a map of our own system, 62 engineering sites and this tracker,
+  and a way to download an answer as a document. The engineering notes:
   [Building Grove v0.1](https://blog.phagyul.ai/p/building-grove-v01-the-agent-harness)
-- **Next:** a first live run on a hosted model, confirmed answers for the
-  evaluations, and a first real job for the coding agent
+- **Next:** people's review of the waiting answers and of the evaluations'
+  expected answers, the fixes the latest answers showed, the rest of the
+  documentation agent, and a first real job for the coding agent
 
 ## What we're working on now
 
